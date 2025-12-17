@@ -1,0 +1,54 @@
+Coincidencias entre variables por actor (umbral = 0.72)
+
+--- General <-> Madre ---
+
+- Score: 0.775 | [General] "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?"  <--->  [Madre] "¿APORTA ECONÓMICAMENTE AL HOGAR?"
+
+--- General <-> Cuidador ---
+
+- Score: 0.775 | [General] "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?"  <--->  [Cuidador] "¿APORTA ECONÓMICAMENTE AL HOGAR?"
+
+--- General <-> Estudiante ---
+
+- Score: 0.752 | [General] "SI LA RESPUESTA ES SI, POR FAVOR ESCRIBA EL HORARIO DE LA JORNADA"  <--->  [Estudiante] "SI LA RESPUESTA ES AFIRMATIVA, POR FAVOR ESCRIBA QUIÉN DE LA FAMILIA"
+
+--- General <-> Docente/Administrador ---
+
+- Score: 1.0 | [General] "TIPO DE DOCUMENTO DEL ACUDIENTE"  <--->  [Docente/Administrador] "TIPO DE DOCUMENTO DEL ACUDIENTE"
+- Score: 1.0 | [General] "NÚMERO DE DOCUMENTO DEL ACUDIENTE (Sólo números, no símbolos, puntos ni"  <--->  [Docente/Administrador] "NÚMERO DE DOCUMENTO DEL ACUDIENTE (Sólo números, no símbolos, puntos ni"
+- Score: 0.852 | [General] "NOMBRES COMPLETOS DEL ESTUDIANTE"  <--->  [Docente/Administrador] "NOMBRES COMPLETOS DEL DOCENTE"
+- Score: 0.761 | [General] "NOMBRE Y APELLIDOS COMPLETOS DEL ACUDIENTE"  <--->  [Docente/Administrador] "NOMBRES COMPLETOS DEL DOCENTE"
+
+--- Madre <-> Padre ---
+
+- Score: 1.0 | [Madre] "OCUPACIÓN ACTUAL"  <--->  [Padre] "OCUPACIÓN ACTUAL"
+- Score: 1.0 | [Madre] "TIPO DE TRABAJO"  <--->  [Padre] "TIPO DE TRABAJO"
+- Score: 1.0 | [Madre] "HORARIOS DE TRABAJO"  <--->  [Padre] "HORARIOS DE TRABAJO"
+- Score: 0.868 | [Madre] "NIVEL EDUCATIVO DE LA MADRE"  <--->  [Padre] "N IVEL EDUCATIVO DEL PADRE"
+- Score: 0.765 | [Madre] "TIPO DE TRABAJO"  <--->  [Padre] "HORARIOS DE TRABAJO"
+
+--- Madre <-> Cuidador ---
+
+- Score: 1.0 | [Madre] "¿APORTA ECONÓMICAMENTE AL HOGAR?"  <--->  [Cuidador] "¿APORTA ECONÓMICAMENTE AL HOGAR?"
+- Score: 1.0 | [Madre] "OCUPACIÓN ACTUAL"  <--->  [Cuidador] "OCUPACIÓN ACTUAL"
+- Score: 1.0 | [Madre] "TIPO DE TRABAJO"  <--->  [Cuidador] "TIPO DE TRABAJO"
+- Score: 0.973 | [Madre] "HORARIOS DE TRABAJO"  <--->  [Cuidador] "HORARIO DE TRABAJO"
+- Score: 0.788 | [Madre] "TIPO DE TRABAJO"  <--->  [Cuidador] "HORARIO DE TRABAJO"
+- Score: 0.772 | [Madre] "NIVEL EDUCATIVO DE LA MADRE"  <--->  [Cuidador] "NIVEL EDUCATIVO DEL CUIDADOR ."
+
+--- Padre <-> Cuidador ---
+
+- Score: 1.0 | [Padre] "OCUPACIÓN ACTUAL"  <--->  [Cuidador] "OCUPACIÓN ACTUAL"
+- Score: 1.0 | [Padre] "TIPO DE TRABAJO"  <--->  [Cuidador] "TIPO DE TRABAJO"
+- Score: 0.973 | [Padre] "HORARIOS DE TRABAJO"  <--->  [Cuidador] "HORARIO DE TRABAJO"
+- Score: 0.821 | [Padre] "N IVEL EDUCATIVO DEL PADRE"  <--->  [Cuidador] "NIVEL EDUCATIVO DEL CUIDADOR ."
+- Score: 0.788 | [Padre] "TIPO DE TRABAJO"  <--->  [Cuidador] "HORARIO DE TRABAJO"
+
+--- Estudiante <-> Cierre ---
+
+- Score: 0.985 | [Estudiante] "QUE OTRA ACTIVIDAD DEPO RTIVA LE GUSTARIA QUE SE IMPLEMENTE EN LA"  <--->  [Cierre] "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA"
+- Score: 0.982 | [Estudiante] "DE LAS SIGUIENTES OPCI ONES DE FORMACIO DEPORTIVA ESCOGA"  <--->  [Cierre] "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA"
+- Score: 0.906 | [Estudiante] "QUE OTRA ACTIVIDAD CULTIRAL LE GUSTARIA QUE SE IMPLEMENTE EN LA"  <--->  [Cierre] "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA"
+- Score: 0.873 | [Estudiante] "DE LAS SIGUIENTES OPCIONES DE FORMACIO CULTURAL ESCOGA"  <--->  [Cierre] "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA"
+- Score: 0.857 | [Estudiante] "DE LAS SIGUIENTES OPCIONES DE FORMACIO VOCACIONAL ESCOGA"  <--->  [Cierre] "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA"
+- Score: 0.85 | [Estudiante] "QUE OTRA ACTIVIDAD VOCACIONAL LE GUSTARIA QUE SE IMPLEMENTE EN"  <--->  [Cierre] "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA"

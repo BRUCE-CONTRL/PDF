@@ -1,0 +1,19 @@
+FLUJO DE BASE DE DATOS MULTITENANCY - CÁTEDRA DE FAMILIA
+
+La base de datos está diseñada con arquitectura multitenancy donde cada institución educativa funciona como un tenant independiente. Esto significa que los datos de una institución están completamente aislados de otras instituciones, garantizando privacidad y seguridad.
+
+El sistema maneja cuatro tipos de usuarios con diferentes niveles de acceso. Los administradores tienen acceso global a todas las instituciones, los docentes solo pueden ver datos de su institución específica, los acudientes únicamente acceden a información de sus hijos, y los estudiantes solo ven sus propios datos académicos.
+
+La autenticación funciona mediante JWT que incluye el tenant_id (identificador de la institución). Cuando un usuario inicia sesión, el sistema genera un token que contiene su rol y la institución a la que pertenece. Este token se usa en cada petición para filtrar automáticamente los datos por institución.
+
+El flujo operacional comienza cuando el administrador configura la institución, creando períodos académicos, cursos y registrando docentes. Los docentes pueden entonces asignar tareas de Cátedra de Familia a sus cursos. El sistema notifica automáticamente a los acudientes sobre las nuevas asignaciones. Los acudientes envían evidencias de las actividades realizadas con sus hijos, y finalmente los docentes califican estas entregas para generar reportes de boletín.
+
+Para optimizar el rendimiento en consultas multitenancy, se implementaron columnas desnormalizadas de institución en las tablas de mayor volumen como entregas, calificaciones y notificaciones. Esto evita múltiples joins y mejora significativamente la velocidad de las consultas. También se crearon triggers automáticos que validan la consistencia entre instituciones y previenen cruces de datos entre diferentes tenants.
+
+Los índices están optimizados con campos compuestos que incluyen institución_id como primera columna, permitiendo que PostgreSQL filtre eficientemente por tenant desde el inicio de la consulta. Esto es especialmente importante en tablas como entregas y calificaciones que pueden crecer considerablemente.
+
+El esquema soporta relaciones many-to-many como estudiante-acudiente (un estudiante puede tener varios acudientes y un acudiente puede tener varios hijos) y docente-curso (un docente puede enseñar varios cursos), siempre respetando el aislamiento por institución mediante validaciones automáticas.
+
+La auditoría del sistema registra todas las acciones importantes por tenant, permitiendo rastrear cambios específicos de cada institución. Las notificaciones también se filtran automáticamente por institución para garantizar que los usuarios solo reciban información relevante de su contexto educativo.
+
+Este diseño permite que el sistema escale eficientemente, soportando desde instituciones pequeñas hasta grandes redes educativas, manteniendo siempre el aislamiento completo de datos y optimizando el rendimiento mediante índices especializados y desnormalización estratégica.

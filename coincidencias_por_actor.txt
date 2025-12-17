@@ -1,0 +1,53 @@
+Coincidencias detectadas entre variables por actor
+
+Resumen general:
+Este documento lista las coincidencias (exactas y similares) encontradas entre las variables identificadas para cada actor en el PDF. Cada entrada incluye el par de actores comparados, el texto de la variable en cada actor y una puntuación de similitud (de 0 a 1, donde 1 es idéntico).
+
+--- General <-> Madre ---
+- Hay una similitud entre "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?" (General) y "¿APORTA ECONÓMICAMENTE AL HOGAR?" (Madre). Score: 0.775. Es la misma idea, formulada de forma más general en la sección General.
+
+--- General <-> Cuidador ---
+- Coincidencia similar: "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?" (General) con "¿APORTA ECONÓMICAMENTE AL HOGAR?" (Cuidador). Score: 0.775.
+
+--- General <-> Estudiante ---
+- Relación parcialmente similar entre "SI LA RESPUESTA ES SI, POR FAVOR ESCRIBA EL HORARIO DE LA JORNADA" (General) y "SI LA RESPUESTA ES AFIRMATIVA, POR FAVOR ESCRIBA QUIÉN DE LA FAMILIA" (Estudiante). Score: 0.752. Son frases de instrucción que comienzan igual, pero el campo final es distinto (horario vs quién).
+
+--- General <-> Docente/Administrador ---
+- Exacto: "TIPO DE DOCUMENTO DEL ACUDIENTE" aparece en ambas secciones. Score: 1.0.
+- Exacto: "NÚMERO DE DOCUMENTO DEL ACUDIENTE (...)" aparece igual en ambas. Score: 1.0.
+- Similar: "NOMBRES COMPLETOS DEL ESTUDIANTE" (General) y "NOMBRES COMPLETOS DEL DOCENTE" (Docente/Administrador). Score: 0.852. Etiquetas iguales con sujeto distinto.
+- Similar: "NOMBRE Y APELLIDOS COMPLETOS DEL ACUDIENTE" (General) y "NOMBRES COMPLETOS DEL DOCENTE" (Docente/Administrador). Score: 0.761.
+
+--- Madre <-> Padre ---
+- Coincidencias exactas en campos administrativos: "OCUPACIÓN ACTUAL" (score 1.0), "TIPO DE TRABAJO" (1.0) y "HORARIOS DE TRABAJO" (1.0).
+- Similaridad en "NIVEL EDUCATIVO" entre madre y padre (score 0.868).
+- Hay una similitud menor entre "TIPO DE TRABAJO" y "HORARIOS DE TRABAJO" en las listas (score 0.765), posiblemente por cercanía semántica en el texto extraído.
+
+--- Madre <-> Cuidador ---
+- Coincidencias exactas: "¿APORTA ECONÓMICAMENTE AL HOGAR?", "OCUPACIÓN ACTUAL", "TIPO DE TRABAJO" (score 1.0).
+- Muy alta similitud entre "HORARIOS DE TRABAJO" y "HORARIO DE TRABAJO" (score 0.973), es el mismo campo con leve diferencia en la etiqueta.
+- Similaridad entre "NIVEL EDUCATIVO DE LA MADRE" y "NIVEL EDUCATIVO DEL CUIDADOR" (score 0.772).
+
+--- Padre <-> Cuidador ---
+- Coincidencias exactas: "OCUPACIÓN ACTUAL" y "TIPO DE TRABAJO" (score 1.0).
+- Muy alta similitud en horarios: "HORARIOS DE TRABAJO" vs "HORARIO DE TRABAJO" (score 0.973).
+- Similaridad entre los niveles educativos del padre y del cuidador (score 0.821).
+
+--- Estudiante <-> Cierre ---
+- Varios campos sobre actividades e intereses aparecen repetidos o muy parecidos entre la sección Estudiante y la sección de Cierre. Ejemplos:
+  - "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARIA QUE SE IMPLEMENTE EN LA" (Estudiante) vs "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA" (Cierre). Score: 0.985 (prácticamente idénticas, solo diferencias tipográficas).
+  - "DE LAS SIGUIENTES OPCIONES DE FORMACIO DEPORTIVA ESCOGA" (Estudiante) vs versión en Cierre. Score: 0.982.
+  - También hay coincidencias entre las preguntas de opciones culturales y vocacionales que aparecen duplicadas en Cierre con puntuaciones altas (0.90+), lo que sugiere que parte del contenido se repitió o quedó replicado en el cierre del formulario.
+
+Observaciones y recomendaciones:
+- Las coincidencias exactas entre campos administrativos (tipo y número de documento, ocupación, tipo de trabajo, horarios) indican que esos campos son compartidos entre actores y podrían unificarse en una plantilla común (por ejemplo, un bloque "Información laboral/identificación" reutilizable para Madre/Padre/Cuidador y Docente/Administrador).
+- La presencia de la misma etiqueta para "¿APORTA ECONÓMICAMENTE AL HOGAR?" en General, Madre y Cuidador sugiere que el campo es relevante para varios actores y podría definirse una única variable compartida con contexto (¿se refiere al estudiante o al miembro de la familia?).
+- Respecto a "Docente Orientador": no hay una sección separada de preguntas para "Orientador"; aparece solo como rol. Si deseas que exista un actor `Orientador`, puedo crearle una plantilla (copiando los campos de `Docente/Administrador` o los comunes) y volver a ejecutar la comparación.
+- Si quieres identificar coincidencias menos obvias, puedo bajar el umbral de similitud (por ejemplo a 0.6) y buscar más pares.
+
+Archivos guardados en la carpeta del PDF:
+- variables_coincidencias.json (detalle técnico en JSON)
+- variables_coincidencias_for_word.txt (versión en texto ya creada)
+- coincidencias_por_actor.txt (esta versión en lenguaje natural)
+
+Si quieres que haga alguna acción adicional (crear actor `Orientador`, bajar umbral, o exportar a Word/Excel), dime cuál y lo hago.

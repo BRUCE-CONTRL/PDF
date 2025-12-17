@@ -1,0 +1,149 @@
+Variables de entrada extraídas del PDF — listas por actor
+
+INSTRUCCIONES: Puedes copiar este texto y pegarlo directamente en Word.
+
+=== ESTUDIANTE (Caracterización) ===
+- Nombres completos del estudiante
+- Apellidos completos del estudiante
+- Tipo de documento
+- Número de documento (solo números)
+- País de nacimiento
+- Ciudad o municipio de nacimiento
+- Fecha de nacimiento
+- Edad del estudiante
+- Grupo sanguíneo
+- RH
+- Sexo
+- Municipio de domicilio
+- Corregimiento / Sector / Vereda
+- Dirección / Barrio (si aplica)
+- Número de teléfono celular del acudiente
+- Número de teléfono celular de emergencia
+- Correo electrónico del estudiante (si cuenta)
+- Afiliación a seguridad social / nombre de la entidad de salud
+- Etnia
+
+Salud y condiciones:
+- Enfermedades de importancia que ha padecido
+- Alergias a medicamentos o alimentos (especificar)
+- Morbilidades presentes (marcar las que apliquen)
+- Medicamentos que consume (nombre y dosis)
+- Situaciones de riesgo que presenta el estudiante
+- Dificultades físicas (describir)
+
+Composición y dinámica familiar:
+- Sistema familiar (ej. nuclear, extendida, monoparental)
+- Condiciones actuales del ambiente familiar
+- Con quién convive el estudiante en el hogar
+- En caso de convivir con otros familiares, especificar cuáles
+- Número de personas que conforman el núcleo familiar
+- ¿Tiene hermanos/ hermanas? (sí/no)
+- Número de hermanos (sin contar al estudiante)
+- Lugar que ocupa entre los hermanos
+- ¿Cuenta con hermanos estudiando en la institución? (sí/no)
+- ¿Cuántos? (si aplica)
+- Nombres y apellidos completos de hermanos que estudian en la institución (si aplica)
+
+Condición socioeconómica y vivienda:
+- ¿El estudiante aporta económicamente al hogar? (sí/no)
+- Horario de la jornada laboral que realiza (si aporta)
+- Ingresos totales del grupo familiar (rango respecto al SMLV)
+- Tipo de vivienda (casa, apartamento, cuarto, otro)
+- Estrato socioeconómico del lugar de residencia
+- Tenencia de la vivienda (propia, con crédito, arriendo, usufructo, etc.)
+- Servicios públicos y derivados con que cuenta la vivienda (energía, agua, alcantarillado, gas, Internet, TV, etc.)
+- Número de habitaciones usadas para dormir
+- ¿Comparte habitación? (sí/no) — ¿Con cuántos miembros?
+- ¿Comparte cama con algún adulto o familiar? (sí/no) — especificar quién
+
+Escolaridad y apoyos:
+- Condición escolar (nuevo, antiguo, repitente, promoción anticipada, etc.)
+- Nombre del colegio de procedencia (si es nuevo)
+- Año de ingreso a la IE y grado inicial (si es antiguo)
+- Grados reprobados (si aplica)
+- ¿Ha solicitado promoción anticipada? (sí/no) — ¿para qué grado?
+- ¿Logró la promoción anticipada? (sí/no) — ¿en qué grados?
+- Subsidios y apoyos escolares (subsidio condicionado, transporte, Familias en Acción, otros programas)
+- En caso afirmativo, especificar el programa o apoyo
+
+Acceso y hábitos de estudio:
+- Medio de acceso al colegio (a pie, bicicleta, vehículo particular, moto, transporte público gratuito/pagado, transporte SED, escolar privado, app)
+- Lugar de estudio en la casa (comedor, habitación, sala, estudio, sin sitio específico)
+- ¿Cuenta con TV en la habitación? (sí/no)
+- ¿Cuenta con apoyo familiar para realizar tareas? (sí/no) — especificar quién
+- ¿Cuenta con apoyo académico/social de alguna fundación o corporación? (nombre)
+- Recursos tecnológicos disponibles (computador, tablet, celular con datos, Smart TV, red de Internet, ninguno)
+- Autoevaluación del desempeño académico (superior, alto, básico, bajo)
+- Áreas de mejor y peor desempeño académico (matemáticas, humanidades, ciencias, expresión, tecnología, etc.)
+- Participación en actividades extracurriculares en jornada contraria (sí/no) — especificar
+- Vinculación a actividad deportiva de alto rendimiento (sí/no) — especificar
+
+Centros de interés y tiempo libre:
+- Actividades culturales que desarrolla en casa
+- Orden de preferencia en actividades culturales (música, chirimía, teatro, danzas, etc.)
+- Actividades deportivas de interés y orden de preferencia (fútbol, baloncesto, voleibol, gimnasia, etc.)
+- Actividades vocacionales de interés y orden de preferencia (artesanías, tejido, cocina, robótica, etc.)
+- Otras actividades que desearía que se implementen en la institución (cultural, deportiva, vocacional)
+- Actividades que realiza en su tiempo libre (ver TV, videojuegos, internet/redes, escuchar música, jugar con amigos, leer, deporte, dormir, tareas, dibujar, escribir, bailar, otras)
+
+=== MADRE ===
+- Edad (respuesta corta)
+- Nivel educativo de la madre (primaria incompleta/completa, bachillerato, técnico, profesional, postgrado, ninguno)
+- ¿Aporta económicamente al hogar? (sí/no)
+- Ocupación actual (empleada, desempleada, trabajadora independiente, hogar)
+- Tipo de trabajo (formal/informal/no aplica)
+- Horarios de trabajo
+
+=== PADRE ===
+- Edad (respuesta corta)
+- Nivel educativo del padre (similar opciones a la madre)
+- ¿Aporta económicamente al hogar? (sí/no)
+- Ocupación actual (empleado, desempleado, trabajador independiente, hogar)
+- Tipo de trabajo (formal/informal/no aplica)
+- Horarios de trabajo
+- En casa, con quién permanece la mayor parte del tiempo el estudiante (padres, cuidador adulto en la misma casa, cuidador en diferente vivienda, hermanos mayores/menores, familiar menor, solo(a))
+
+=== CUIDADOR ===
+- Edad (respuesta corta)
+- Nivel educativo del cuidador (opciones similares)
+- ¿Aporta económicamente al hogar? (sí/no/no aplica)
+- Ocupación actual
+- Tipo de trabajo
+- Horario de trabajo
+- ¿Cuenta el estudiante con hermanos en educación superior? (sí/no)
+- ¿Cuántos hermanos han finalizado educación superior? (0,1,2,3,4+)
+- El título obtenido a qué nivel corresponde (técnico, tecnólogo, universitario, ninguno)
+- ¿Quién ejerce la autoridad en casa? (ambos padres, padre, madre, hermanos, acudiente, otros familiares)
+- Si otros familiares ejercen la autoridad, especificar quiénes
+- Formas de sanción cuando el estudiante comete una falta (llamado de atención, agresión verbal, física, cohibir actividades, ninguna, otras)
+- Si usan otras formas de sanción, describirlas
+
+=== DOCENTE / ADMINISTRADOR ===
+- Nombres completos del docente
+- Apellidos del docente
+- Tipo de documento (cedula, cedula de extranjería, pasaporte)
+- Número de documento (solo números)
+- Correo electrónico
+- Número de contacto telefónico
+- Persona a quien se llama en caso de emergencia
+- Número de contacto de emergencia
+- Rol que desempeña (Rector(a), Coordinador(a), Docente Orientador, Docente PTAFI3.0, Docente de Aula, etc.)
+
+=== DOCENTE DE AULA (preguntas específicas) ===
+- ¿Es director(a) de grado? (sí/no)
+- ¿En qué grado ejerce la dirección de grado? (respuesta corta)
+- Área que orienta (respuesta corta)
+- Qué centro de interés cultural/deportivo/vocacional desea orientar (respuesta corta)
+
+=== CIERRE / METADATOS ===
+- Persona que contestó la encuesta (padre, madre, familiar, acudiente/cuidador, estudiante)
+- Si la persona que contestó es familiar, escribir el parentesco
+- Fecha de diligenciamiento de la encuesta
+- Observaciones generales (campo libre)
+
+=== NOTA SOBRE COINCIDENCIAS ===
+- En el documento se detectó la presencia del rol "Docente Orientador" en la lista de roles, pero no existe una sección separada con preguntas exclusivas para "Orientador". Por eso no se hallaron coincidencias exactas automáticas entre "Docente" y "Orientador".
+- Si deseas que trate a "Docente Orientador" como actor separado, puedo extraer y agrupar las preguntas que compartan con "Docente" o crear una plantilla combinada para ambos.
+
+---
+Archivo generado automáticamente: variables_por_actor_for_word.txt

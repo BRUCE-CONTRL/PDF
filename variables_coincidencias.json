@@ -1,0 +1,282 @@
+{
+  "threshold": 0.72,
+  "matches": {
+    "General <-> Madre": [
+      {
+        "actor_1": "General",
+        "actor_2": "Madre",
+        "index_actor_1": 51,
+        "index_actor_2": 1,
+        "texto_actor_1": "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?",
+        "texto_actor_2": "¿APORTA ECONÓMICAMENTE AL HOGAR?",
+        "score": 0.775
+      }
+    ],
+    "General <-> Cuidador": [
+      {
+        "actor_1": "General",
+        "actor_2": "Cuidador",
+        "index_actor_1": 51,
+        "index_actor_2": 1,
+        "texto_actor_1": "¿EL ESTUDIANTE APORTA ECONÓMICAMENTE A SU HOGAR?",
+        "texto_actor_2": "¿APORTA ECONÓMICAMENTE AL HOGAR?",
+        "score": 0.775
+      }
+    ],
+    "General <-> Estudiante": [
+      {
+        "actor_1": "General",
+        "actor_2": "Estudiante",
+        "index_actor_1": 52,
+        "index_actor_2": 16,
+        "texto_actor_1": "SI LA RESPUESTA ES SI, POR FAVOR ESCRIBA EL HORARIO DE LA JORNADA",
+        "texto_actor_2": "SI LA RESPUESTA ES AFIRMATIVA, POR FAVOR ESCRIBA QUIÉN DE LA FAMILIA",
+        "score": 0.752
+      }
+    ],
+    "General <-> Docente/Administrador": [
+      {
+        "actor_1": "General",
+        "actor_2": "Docente/Administrador",
+        "index_actor_1": 28,
+        "index_actor_2": 2,
+        "texto_actor_1": "TIPO DE DOCUMENTO DEL ACUDIENTE",
+        "texto_actor_2": "TIPO DE DOCUMENTO DEL ACUDIENTE",
+        "score": 1.0
+      },
+      {
+        "actor_1": "General",
+        "actor_2": "Docente/Administrador",
+        "index_actor_1": 29,
+        "index_actor_2": 3,
+        "texto_actor_1": "NÚMERO DE DOCUMENTO DEL ACUDIENTE (Sólo números, no símbolos, puntos ni",
+        "texto_actor_2": "NÚMERO DE DOCUMENTO DEL ACUDIENTE (Sólo números, no símbolos, puntos ni",
+        "score": 1.0
+      },
+      {
+        "actor_1": "General",
+        "actor_2": "Docente/Administrador",
+        "index_actor_1": 5,
+        "index_actor_2": 0,
+        "texto_actor_1": "NOMBRES COMPLETOS DEL ESTUDIANTE",
+        "texto_actor_2": "NOMBRES COMPLETOS DEL DOCENTE",
+        "score": 0.852
+      },
+      {
+        "actor_1": "General",
+        "actor_2": "Docente/Administrador",
+        "index_actor_1": 26,
+        "index_actor_2": 0,
+        "texto_actor_1": "NOMBRE Y APELLIDOS COMPLETOS DEL ACUDIENTE",
+        "texto_actor_2": "NOMBRES COMPLETOS DEL DOCENTE",
+        "score": 0.761
+      }
+    ],
+    "Madre <-> Padre": [
+      {
+        "actor_1": "Madre",
+        "actor_2": "Padre",
+        "index_actor_1": 2,
+        "index_actor_2": 1,
+        "texto_actor_1": "OCUPACIÓN ACTUAL",
+        "texto_actor_2": "OCUPACIÓN ACTUAL",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Padre",
+        "index_actor_1": 3,
+        "index_actor_2": 2,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "TIPO DE TRABAJO",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Padre",
+        "index_actor_1": 4,
+        "index_actor_2": 3,
+        "texto_actor_1": "HORARIOS DE TRABAJO",
+        "texto_actor_2": "HORARIOS DE TRABAJO",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Padre",
+        "index_actor_1": 0,
+        "index_actor_2": 0,
+        "texto_actor_1": "NIVEL EDUCATIVO DE LA MADRE",
+        "texto_actor_2": "N IVEL EDUCATIVO DEL PADRE",
+        "score": 0.868
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Padre",
+        "index_actor_1": 3,
+        "index_actor_2": 3,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "HORARIOS DE TRABAJO",
+        "score": 0.765
+      }
+    ],
+    "Madre <-> Cuidador": [
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 1,
+        "index_actor_2": 1,
+        "texto_actor_1": "¿APORTA ECONÓMICAMENTE AL HOGAR?",
+        "texto_actor_2": "¿APORTA ECONÓMICAMENTE AL HOGAR?",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 2,
+        "index_actor_2": 2,
+        "texto_actor_1": "OCUPACIÓN ACTUAL",
+        "texto_actor_2": "OCUPACIÓN ACTUAL",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 3,
+        "index_actor_2": 3,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "TIPO DE TRABAJO",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 4,
+        "index_actor_2": 4,
+        "texto_actor_1": "HORARIOS DE TRABAJO",
+        "texto_actor_2": "HORARIO DE TRABAJO",
+        "score": 0.973
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 3,
+        "index_actor_2": 4,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "HORARIO DE TRABAJO",
+        "score": 0.788
+      },
+      {
+        "actor_1": "Madre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 0,
+        "index_actor_2": 0,
+        "texto_actor_1": "NIVEL EDUCATIVO DE LA MADRE",
+        "texto_actor_2": "NIVEL EDUCATIVO DEL CUIDADOR .",
+        "score": 0.772
+      }
+    ],
+    "Padre <-> Cuidador": [
+      {
+        "actor_1": "Padre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 1,
+        "index_actor_2": 2,
+        "texto_actor_1": "OCUPACIÓN ACTUAL",
+        "texto_actor_2": "OCUPACIÓN ACTUAL",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Padre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 2,
+        "index_actor_2": 3,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "TIPO DE TRABAJO",
+        "score": 1.0
+      },
+      {
+        "actor_1": "Padre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 3,
+        "index_actor_2": 4,
+        "texto_actor_1": "HORARIOS DE TRABAJO",
+        "texto_actor_2": "HORARIO DE TRABAJO",
+        "score": 0.973
+      },
+      {
+        "actor_1": "Padre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 0,
+        "index_actor_2": 0,
+        "texto_actor_1": "N IVEL EDUCATIVO DEL PADRE",
+        "texto_actor_2": "NIVEL EDUCATIVO DEL CUIDADOR .",
+        "score": 0.821
+      },
+      {
+        "actor_1": "Padre",
+        "actor_2": "Cuidador",
+        "index_actor_1": 2,
+        "index_actor_2": 4,
+        "texto_actor_1": "TIPO DE TRABAJO",
+        "texto_actor_2": "HORARIO DE TRABAJO",
+        "score": 0.788
+      }
+    ],
+    "Estudiante <-> Cierre": [
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 30,
+        "index_actor_2": 3,
+        "texto_actor_1": "QUE OTRA ACTIVIDAD DEPO RTIVA LE GUSTARIA QUE SE IMPLEMENTE EN LA",
+        "texto_actor_2": "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA",
+        "score": 0.985
+      },
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 29,
+        "index_actor_2": 2,
+        "texto_actor_1": "DE LAS SIGUIENTES OPCI ONES DE FORMACIO DEPORTIVA ESCOGA",
+        "texto_actor_2": "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA",
+        "score": 0.982
+      },
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 28,
+        "index_actor_2": 3,
+        "texto_actor_1": "QUE OTRA ACTIVIDAD CULTIRAL LE GUSTARIA QUE SE IMPLEMENTE EN LA",
+        "texto_actor_2": "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA",
+        "score": 0.906
+      },
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 27,
+        "index_actor_2": 2,
+        "texto_actor_1": "DE LAS SIGUIENTES OPCIONES DE FORMACIO CULTURAL ESCOGA",
+        "texto_actor_2": "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA",
+        "score": 0.873
+      },
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 31,
+        "index_actor_2": 2,
+        "texto_actor_1": "DE LAS SIGUIENTES OPCIONES DE FORMACIO VOCACIONAL ESCOGA",
+        "texto_actor_2": "DE LAS SIGUIENTES OPCIONES DE FO RMACIO DEPORTIVA ESCOGA",
+        "score": 0.857
+      },
+      {
+        "actor_1": "Estudiante",
+        "actor_2": "Cierre",
+        "index_actor_1": 32,
+        "index_actor_2": 3,
+        "texto_actor_1": "QUE OTRA ACTIVIDAD VOCACIONAL LE GUSTARIA QUE SE IMPLEMENTE EN",
+        "texto_actor_2": "QUE OTRA ACTIVIDAD DEPORTIVA LE GUSTARI A QUE SE IMPLEMENTE EN LA",
+        "score": 0.85
+      }
+    ]
+  }
+}
